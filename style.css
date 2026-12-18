@@ -1,0 +1,30 @@
+#header {
+    color: white;
+    background-color: black;
+    height: 40px;
+    width: 100%;
+    text-align: center;
+}
+#Game {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 50%;
+}
+
+#button {
+    color: white;
+    background-color: rgb(16, 113, 193);
+    height: 40px;
+    width: 100px;
+    border-radius: 10px;
+}
+#result {
+    color: white;
+    background-color: rgb(16, 113, 193);
+    height: 40px;
+    width: 500px;
+    border-radius: 10px;
+    text-align: center;
+}
